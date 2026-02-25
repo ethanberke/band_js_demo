@@ -47,12 +47,12 @@ export default function App() {
         <br></br>
 
       <div style={styles.buttonRow}>
-        <button onClick={() => playSong(spanishFlea)}>
-          Play Spanish Flea
-        </button>
-
         <button onClick={() => playSong(jump)}>
           Play Jump
+        </button>
+        
+        <button onClick={() => playSong(spanishFlea)}>
+          Play Spanish Flea
         </button>
 
       </div>

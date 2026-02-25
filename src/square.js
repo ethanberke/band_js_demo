@@ -5,7 +5,6 @@ let conductor = new Conductor();
 conductor.setTimeSignature(4, 4);
 conductor.setTempo(120);
 
-
 let piano = conductor.createInstrument('square');
 
 piano.note('eighth', 'C4')
