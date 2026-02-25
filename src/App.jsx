@@ -2,6 +2,10 @@ import React, { useRef } from "react";
 
 import spanishFlea from "./spanish_flea";
 import jump from "./jump";
+import sine from "./sine";
+import square from "./square";
+import sawtooth from "./sawtooth";
+import triangle from "./triangle";
 
 export default function App() {
   const currentPlayer = useRef(null);
@@ -28,7 +32,27 @@ export default function App() {
     <div style={styles.container}>
       <h1>🎵 BandJS Demo</h1>
 
+
       <div style={styles.buttonRow}>
+
+        <button onClick={() => playSong(square)}>
+          Square
+        </button>
+
+        <button onClick={() => playSong(triangle)}>
+          Triangle
+        </button>
+
+        <button onClick={() => playSong(sawtooth)}>
+          Sawtooth
+        </button>
+
+        <button onClick={() => playSong(sine)}>
+          Sine
+        </button>
+
+        <br></br>
+
         <button onClick={() => playSong(spanishFlea)}>
           Play Spanish Flea
         </button>
@@ -37,16 +61,8 @@ export default function App() {
           Play Jump
         </button>
 
-        <button onClick={() => playSong(createSong3)}>
-          Play Song 3
-        </button>
       </div>
 
-      <div style={{ marginTop: 20 }}>
-        <button onClick={stopSong} style={styles.stopButton}>
-          ⏹ Stop
-        </button>
-      </div>
     </div>
   );
 }
