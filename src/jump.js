@@ -43,6 +43,7 @@ function firstFourBars() {
 
 
     leftHand.note('whole', 'C2')
+    
     leftHand2.note('whole', 'C3')
 
     // Bar2

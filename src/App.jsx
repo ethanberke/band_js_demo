@@ -12,20 +12,14 @@ export default function App() {
   const currentPlayer = useRef(null);
 
   const playSong = (createSongFn) => {
-    if (currentPlayer.current) {
-      currentPlayer.current.stop();
-    }
-
     const player = createSongFn();
     currentPlayer.current = player;
     player.play();
   };
 
-
   return (
     <div style={styles.container}>
       <h1>🎵 BandJS Demo</h1>
-
 
       <div style={styles.buttonRow}>
 
@@ -49,9 +43,10 @@ export default function App() {
           White Noise
         </button>
       </div>
+
         <br></br>
 
-        <div style={styles.buttonRow}>
+      <div style={styles.buttonRow}>
         <button onClick={() => playSong(spanishFlea)}>
           Play Spanish Flea
         </button>
@@ -61,7 +56,6 @@ export default function App() {
         </button>
 
       </div>
-
     </div>
   );
 }
