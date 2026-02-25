@@ -10,17 +10,17 @@ let piano = conductor.createInstrument('sine');
 
 piano.note('eighth', 'C4')
     .note('eighth', 'D4')
-    .note('eighth', 'E4')
+    .note('eighth', 'Eb4')
     .note('eighth', 'F4')
     .note('eighth', 'G4')
-    .note('eighth', 'A4')
+    .note('eighth', 'Ab4')
     .note('eighth', 'B4')
     .note('eighth', 'C5')
     .note('eighth', 'B4')
-    .note('eighth', 'A4')
+    .note('eighth', 'Ab4')
     .note('eighth', 'G4')
     .note('eighth', 'F4')
-    .note('eighth', 'E4')
+    .note('eighth', 'Eb4')
     .note('eighth', 'D4')
     .note('quarter', 'C4');
 

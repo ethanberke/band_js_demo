@@ -6,12 +6,12 @@ import sine from "./sine";
 import square from "./square";
 import sawtooth from "./sawtooth";
 import triangle from "./triangle";
+import whitenoise from "./whitenoise";
 
 export default function App() {
   const currentPlayer = useRef(null);
 
   const playSong = (createSongFn) => {
-    // Stop any currently playing song
     if (currentPlayer.current) {
       currentPlayer.current.stop();
     }
@@ -21,12 +21,6 @@ export default function App() {
     player.play();
   };
 
-  const stopSong = () => {
-    if (currentPlayer.current) {
-      currentPlayer.current.stop();
-      currentPlayer.current = null;
-    }
-  };
 
   return (
     <div style={styles.container}>
@@ -51,8 +45,13 @@ export default function App() {
           Sine
         </button>
 
+        <button onClick={() => playSong(whitenoise)}>
+          White Noise
+        </button>
+      </div>
         <br></br>
 
+        <div style={styles.buttonRow}>
         <button onClick={() => playSong(spanishFlea)}>
           Play Spanish Flea
         </button>
@@ -69,18 +68,16 @@ export default function App() {
 
 const styles = {
   container: {
-    textAlign: "center",
-    marginTop: "100px",
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "center",
+    justifyContent: "center",
+    minHeight: "100vh",
     fontFamily: "sans-serif"
   },
   buttonRow: {
     display: "flex",
+    gap: "10px",
     justifyContent: "center",
-    gap: "20px"
-  },
-  stopButton: {
-    backgroundColor: "red",
-    color: "white",
-    padding: "10px 20px"
   }
 };
